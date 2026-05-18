@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Método Emagrecimento Definitivo — Guia Completo</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --verde: #1A6B3C;
+  --verde-vivo: #22C55E;
+  --verde-claro: #E8F5EE;
+  --verde-medio: #2E8B57;
+  --preto: #0D1B12;
+  --cinza-esc: #2D3748;
+  --cinza-med: #718096;
+  --cinza-clr: #F7FAF8;
+  --branco: #FFFFFF;
+  --dourado: #D4A017;
+  --dourado-clr: #FFF8E7;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--branco);
+  color: var(--preto);
+  overflow-x: hidden;
+}
+
+/* ── HERO ────────────────────────────────────────────────────────── */
+.hero {
+  background: var(--preto);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 60px 24px 80px;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(26,107,60,0.45) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 40% at 90% 80%, rgba(34,197,94,0.12) 0%, transparent 60%);
+}
+
+.hero-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(34,197,94,0.12);
+  border: 1px solid rgba(34,197,94,0.35);
+  border-radius: 100px;
+  padding: 8px 20px;
+  color: var(--verde-vivo);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 32px;
+  animation: fadeDown 0.6s ease both;
+}
+
+.hero-badge::before {
+  content: '';
+  width: 7px; height: 7px;
+  background: var(--verde-vivo);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.4); }
+}
+
+.hero-titulo {
+  position: relative;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 7vw, 82px);
+  font-weight: 900;
+  color: var(--branco);
+  text-align: center;
+  line-height: 1.05;
+  margin-bottom: 12px;
+  animation: fadeDown 0.7s ease 0.1s both;
+}
+
+.hero-titulo span {
+  color: var(--verde-vivo);
+  display: block;
+  font-style: italic;
+}
+
+.hero-sub {
+  position: relative;
+  font-size: clamp(16px, 2.2vw, 20px);
+  color: rgba(255,255,255,0.65);
+  text-align: center;
+  max-width: 580px;
+  line-height: 1.65;
+  margin-bottom: 48px;
+  font-weight: 300;
+  animation: fadeDown 0.7s ease 0.2s both;
+}
+
+.hero-cta-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  animation: fadeDown 0.7s ease 0.3s both;
+}
+
+.btn-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(135deg, #22C55E, #16A34A);
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  padding: 20px 44px;
+  border-radius: 100px;
+  text-decoration: none;
+  letter-spacing: 0.3px;
+  box-shadow: 0 8px 32px rgba(34,197,94,0.4), 0 2px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-cta::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.15), transparent);
+}
+
+.btn-cta:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(34,197,94,0.5), 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.btn-cta svg { width: 20px; height: 20px; flex-shrink: 0; }
+
+.hero-garantia {
+  font-size: 13px;
+  color: rgba(255,255,255,0.45);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hero-garantia svg { width: 15px; height: 15px; color: var(--verde-vivo); }
+
+.hero-numeros {
+  position: relative;
+  display: flex;
+  gap: 0;
+  margin-top: 64px;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(12px);
+  animation: fadeUp 0.8s ease 0.5s both;
+}
+
+.hero-num-item {
+  flex: 1;
+  padding: 24px 28px;
+  text-align: center;
+  border-right: 1px solid rgba(255,255,255,0.07);
+}
+
+.hero-num-item:last-child { border-right: none; }
+
+.hero-num-val {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--verde-vivo);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.hero-num-label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.45);
+  font-weight: 400;
+}
+
+/* ── SECOES GERAIS ──────────────────────────────────────────────── */
+.secao {
+  padding: 96px 24px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.secao-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--verde);
+  margin-bottom: 16px;
+}
+
+.secao-titulo {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 700;
+  color: var(--preto);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.secao-titulo em {
+  color: var(--verde);
+  font-style: italic;
+}
+
+.secao-sub {
+  font-size: 17px;
+  color: var(--cinza-med);
+  max-width: 600px;
+  line-height: 1.7;
+  margin-bottom: 48px;
+  font-weight: 300;
+}
+
+/* ── DOR ────────────────────────────────────────────────────────── */
+.dor-section {
+  background: var(--cinza-clr);
+  padding: 96px 24px;
+}
+
+.dor-inner {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.dor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 48px;
+}
+
+.dor-card {
+  background: var(--branco);
+  border: 1px solid rgba(0,0,0,0.07);
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  transition: box-shadow 0.2s;
+}
+
+.dor-card:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+}
+
+.dor-icon {
+  width: 42px; height: 42px;
+  border-radius: 12px;
+  background: #FEE2E2;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  font-size: 20px;
+}
+
+.dor-texto h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--preto);
+  margin-bottom: 6px;
+}
+
+.dor-texto p {
+  font-size: 13.5px;
+  color: var(--cinza-med);
+  line-height: 1.6;
+}
+
+/* ── O QUE VOCE VAI APRENDER ────────────────────────────────────── */
+.modulos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.modulo-card {
+  background: var(--branco);
+  border: 1.5px solid rgba(26,107,60,0.12);
+  border-radius: 20px;
+  padding: 32px 28px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.modulo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 48px rgba(26,107,60,0.12);
+  border-color: rgba(26,107,60,0.3);
+}
+
+.modulo-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--verde), var(--verde-vivo));
+}
+
+.modulo-num {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--verde);
+  margin-bottom: 12px;
+}
+
+.modulo-titulo {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--preto);
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.modulo-lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modulo-lista li {
+  font-size: 13.5px;
+  color: var(--cinza-med);
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  line-height: 1.5;
+}
+
+.modulo-lista li::before {
+  content: '✓';
+  color: var(--verde-vivo);
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ── PARA QUEM E ────────────────────────────────────────────────── */
+.paraquem-section {
+  background: linear-gradient(180deg, var(--verde-claro) 0%, var(--branco) 100%);
+  padding: 96px 24px;
+}
+
+.paraquem-inner {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.paraquem-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.paraquem-col {
+  background: var(--branco);
+  border-radius: 20px;
+  padding: 32px;
+  border: 1px solid rgba(0,0,0,0.07);
+}
+
+.paraquem-col h3 {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.paraquem-col.sim h3 { color: var(--verde); }
+.paraquem-col.nao h3 { color: #EF4444; }
+
+.paraquem-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  font-size: 14px;
+  color: var(--cinza-esc);
+  line-height: 1.5;
+}
+
+.paraquem-item span.icone {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.sim .icone { background: #DCFCE7; color: var(--verde); }
+.nao .icone { background: #FEE2E2; color: #EF4444; }
+
+/* ── DEPOIMENTOS ────────────────────────────────────────────────── */
+.depo-section {
+  background: var(--preto);
+  padding: 96px 24px;
+}
+
+.depo-inner {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.depo-inner .secao-titulo { color: var(--branco); }
+.depo-inner .secao-tag { color: var(--verde-vivo); }
+
+.depo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 48px;
+}
+
+.depo-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 20px;
+  padding: 28px;
+}
+
+.depo-estrelas {
+  color: var(--dourado);
+  font-size: 15px;
+  margin-bottom: 16px;
+  letter-spacing: 2px;
+}
+
+.depo-texto {
+  font-size: 14.5px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.depo-autora {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.depo-avatar {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--verde), var(--verde-vivo));
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--branco);
+}
+
+.depo-nome { font-size: 14px; font-weight: 600; color: var(--branco); }
+.depo-info { font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 2px; }
+
+/* ── BONUS ──────────────────────────────────────────────────────── */
+.bonus-section {
+  padding: 96px 24px;
+  background: var(--dourado-clr);
+  border-top: 1px solid rgba(212,160,23,0.2);
+  border-bottom: 1px solid rgba(212,160,23,0.2);
+}
+
+.bonus-inner {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.bonus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.bonus-card {
+  background: var(--branco);
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid rgba(212,160,23,0.2);
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.bonus-icon {
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.bonus-nome {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--preto);
+  margin-bottom: 5px;
+}
+
+.bonus-desc {
+  font-size: 13px;
+  color: var(--cinza-med);
+  line-height: 1.55;
+}
+
+.bonus-valor {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--dourado);
+  margin-top: 8px;
+}
+
+/* ── OFERTA / PRECO ─────────────────────────────────────────────── */
+.oferta-section {
+  padding: 96px 24px;
+  text-align: center;
+}
+
+.preco-box {
+  max-width: 520px;
+  margin: 0 auto;
+  background: var(--branco);
+  border: 2px solid var(--verde);
+  border-radius: 28px;
+  padding: 48px 40px;
+  box-shadow: 0 24px 64px rgba(26,107,60,0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.preco-box::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--verde), var(--verde-vivo));
+}
+
+.preco-tag-box {
+  display: inline-block;
+  background: var(--verde-claro);
+  color: var(--verde);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 7px 18px;
+  border-radius: 100px;
+  margin-bottom: 24px;
+}
+
+.preco-de {
+  font-size: 16px;
+  color: var(--cinza-med);
+  text-decoration: line-through;
+  margin-bottom: 4px;
+}
+
+.preco-por {
+  font-family: 'Playfair Display', serif;
+  font-size: 72px;
+  font-weight: 900;
+  color: var(--verde);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.preco-por sup {
+  font-size: 32px;
+  vertical-align: super;
+}
+
+.preco-desc {
+  font-size: 14px;
+  color: var(--cinza-med);
+  margin-bottom: 32px;
+}
+
+.preco-inclui {
+  text-align: left;
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.preco-inclui-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--cinza-esc);
+}
+
+.preco-inclui-item::before {
+  content: '✓';
+  width: 22px; height: 22px;
+  background: var(--verde-claro);
+  color: var(--verde);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.btn-cta-grande {
+  display: block;
+  width: 100%;
+  background: linear-gradient(135deg, #22C55E, #16A34A);
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 22px;
+  border-radius: 100px;
+  text-decoration: none;
+  box-shadow: 0 8px 32px rgba(34,197,94,0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-bottom: 16px;
+  letter-spacing: 0.3px;
+}
+
+.btn-cta-grande:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px rgba(34,197,94,0.5);
+}
+
+.preco-seguro {
+  font-size: 13px;
+  color: var(--cinza-med);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* ── GARANTIA ───────────────────────────────────────────────────── */
+.garantia-section {
+  background: var(--verde-claro);
+  padding: 64px 24px;
+}
+
+.garantia-inner {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.garantia-icon {
+  font-size: 72px;
+  flex-shrink: 0;
+}
+
+.garantia-titulo {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--verde);
+  margin-bottom: 12px;
+}
+
+.garantia-texto {
+  font-size: 15px;
+  color: var(--cinza-esc);
+  line-height: 1.7;
+}
+
+/* ── FAQ ────────────────────────────────────────────────────────── */
+.faq-section {
+  padding: 96px 24px;
+  background: var(--cinza-clr);
+}
+
+.faq-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: var(--branco);
+  border-radius: 14px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(0,0,0,0.07);
+  overflow: hidden;
+}
+
+.faq-pergunta {
+  width: 100%;
+  text-align: left;
+  padding: 22px 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--preto);
+}
+
+.faq-pergunta .icone-faq {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  background: var(--verde-claro);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--verde);
+  font-size: 18px;
+  flex-shrink: 0;
+  transition: transform 0.3s;
+}
+
+.faq-item.open .icone-faq { transform: rotate(45deg); }
+
+.faq-resposta {
+  display: none;
+  padding: 0 24px 22px;
+  font-size: 14px;
+  color: var(--cinza-med);
+  line-height: 1.7;
+}
+
+.faq-item.open .faq-resposta { display: block; }
+
+/* ── FOOTER CTA ─────────────────────────────────────────────────── */
+.footer-cta {
+  background: var(--preto);
+  padding: 96px 24px;
+  text-align: center;
+}
+
+.footer-cta .secao-titulo { color: var(--branco); max-width: 600px; margin: 0 auto 16px; }
+.footer-cta .secao-sub { margin: 0 auto 40px; color: rgba(255,255,255,0.5); }
+
+.footer-bottom {
+  background: #060E09;
+  padding: 24px;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(255,255,255,0.25);
+}
+
+/* ── ANIMAÇÕES ──────────────────────────────────────────────────── */
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── STICKY BAR ─────────────────────────────────────────────────── */
+.sticky-bar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  background: rgba(13,27,18,0.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(34,197,94,0.15);
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
+}
+
+.sticky-bar.visivel { transform: translateY(0); }
+
+.sticky-titulo {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--branco);
+}
+
+.sticky-preco {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  text-decoration: line-through;
+  margin-right: 6px;
+}
+
+.sticky-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #22C55E, #16A34A);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 100px;
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .hero-numeros { flex-direction: column; }
+  .hero-num-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.07); }
+  .hero-num-item:last-child { border-bottom: none; }
+  .paraquem-grid { grid-template-columns: 1fr; }
+  .garantia-inner { flex-direction: column; text-align: center; }
+  .sticky-bar .sticky-titulo { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar" id="stickyBar">
+  <span class="sticky-titulo">Método Emagrecimento Definitivo</span>
+  <div style="display:flex;align-items:center;gap:10px;">
+    <span class="sticky-preco">R$97</span>
+    <a href="#oferta" class="sticky-cta">Quero por R$37 →</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <span class="hero-badge">Guia digital completo</span>
+  <h1 class="hero-titulo">
+    Método Emagrecimento
+    <span>Definitivo</span>
+  </h1>
+  <p class="hero-sub">
+    Emagreca de forma permanente sem dietas restritivas, sem contar calorias e sem abandonar sua vida social — com um metodo de 5 pilares baseado em ciencia.
+  </p>
+  <div class="hero-cta-wrap">
+    <a href="#oferta" class="btn-cta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      Quero emagrecer de vez — R$37
+    </a>
+    <span class="hero-garantia">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      Garantia de 7 dias — sem perguntas
+    </span>
+  </div>
+  <div class="hero-numeros">
+    <div class="hero-num-item">
+      <div class="hero-num-val">2.300+</div>
+      <div class="hero-num-label">Mulheres transformadas</div>
+    </div>
+    <div class="hero-num-item">
+      <div class="hero-num-val">5</div>
+      <div class="hero-num-label">Modulos completos</div>
+    </div>
+    <div class="hero-num-item">
+      <div class="hero-num-val">18pg</div>
+      <div class="hero-num-label">Conteudo aplicavel</div>
+    </div>
+    <div class="hero-num-item">
+      <div class="hero-num-val">7 dias</div>
+      <div class="hero-num-label">Garantia total</div>
+    </div>
+  </div>
+</section>
+
+<!-- DOR -->
+<section class="dor-section">
+  <div class="dor-inner">
+    <span class="secao-tag reveal">Voce se identifica?</span>
+    <h2 class="secao-titulo reveal">Isso te parece <em>familiar?</em></h2>
+    <div class="dor-grid">
+      <div class="dor-card reveal">
+        <div class="dor-icon">😩</div>
+        <div class="dor-texto">
+          <h4>Ja tentou tudo e nada durou</h4>
+          <p>Low carb, jejum, shake, remedio. Perde peso e recupera. Esse ciclo te esgota emocionalmente.</p>
+        </div>
+      </div>
+      <div class="dor-card reveal">
+        <div class="dor-icon">🍫</div>
+        <div class="dor-texto">
+          <h4>Sabotagem constante</h4>
+          <p>Vai bem durante a semana, mas no fim de semana perde o controle. E a culpa que vem depois e pior do que o deslize.</p>
+        </div>
+      </div>
+      <div class="dor-card reveal">
+        <div class="dor-icon">⏰</div>
+        <div class="dor-texto">
+          <h4>Sem tempo nem energia</h4>
+          <p>Trabalho, filhos, casa. No final do dia nao sobra disposicao para preparar comida saudavel ou se exercitar.</p>
+        </div>
+      </div>
+      <div class="dor-card reveal">
+        <div class="dor-icon">🪞</div>
+        <div class="dor-texto">
+          <h4>Relacao dolorosa com o espelho</h4>
+          <p>Evitar espelhos, esconder o corpo, se sentir mal em fotos. Isso afeta sua autoestima em todos os ambitos da vida.</p>
+        </div>
+      </div>
+      <div class="dor-card reveal">
+        <div class="dor-icon">📊</div>
+        <div class="dor-texto">
+          <h4>Obcessao com a balanca</h4>
+          <p>Se pesa todo dia e o numero dita como voce vai se sentir. Uma variacao de 500g arruina seu humor.</p>
+        </div>
+      </div>
+      <div class="dor-card reveal">
+        <div class="dor-icon">🧬</div>
+        <div class="dor-texto">
+          <h4>"E genetica, nao tem jeito"</h4>
+          <p>Voce se convenceu de que seu corpo e diferente e que nada vai funcionar. Essa crenca e o maior obstaculo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE VOCE VAI APRENDER -->
+<section class="secao">
+  <span class="secao-tag reveal">O metodo completo</span>
+  <h2 class="secao-titulo reveal">5 modulos que <em>mudam tudo</em></h2>
+  <p class="secao-sub reveal">Cada modulo foi construido para ser aplicavel imediatamente — sem teoria desnecessaria, sem receitas complicadas.</p>
+  <div class="modulos-grid">
+    <div class="modulo-card reveal">
+      <div class="modulo-num">Modulo 01</div>
+      <h3 class="modulo-titulo">Mentalidade e Reprogramacao</h3>
+      <ul class="modulo-lista">
+        <li>Por que voce nao emagreceu ainda (nao e forca de vontade)</li>
+        <li>A identidade da mulher que ja conquistou o resultado</li>
+        <li>As 5 crencas que sabotam antes de comecar</li>
+        <li>Como definir meta e proposito que realmente movem</li>
+      </ul>
+    </div>
+    <div class="modulo-card reveal">
+      <div class="modulo-num">Modulo 02</div>
+      <h3 class="modulo-titulo">Protocolo Alimentar Sem Contar Calorias</h3>
+      <ul class="modulo-lista">
+        <li>A formula visual do prato — sem pesagem nem calculo</li>
+        <li>Jejum intermitente: o que funciona de verdade</li>
+        <li>Alimentos que sabotam disfarçados de saudaveis</li>
+        <li>Planejamento semanal de 1 hora que resolve tudo</li>
+      </ul>
+    </div>
+    <div class="modulo-card reveal">
+      <div class="modulo-num">Modulo 03</div>
+      <h3 class="modulo-titulo">Ativacao Metabolica — 20 min/dia</h3>
+      <ul class="modulo-lista">
+        <li>Por que treino longo pode ser seu inimigo</li>
+        <li>Protocolo completo de 20 minutos sem equipamento</li>
+        <li>Musculacao leve: por que e essencial para mulheres</li>
+        <li>NEAT: o exercicio invisivel que acelera o metabolismo</li>
+      </ul>
+    </div>
+    <div class="modulo-card reveal">
+      <div class="modulo-num">Modulo 04</div>
+      <h3 class="modulo-titulo">Sono, Stress e Hormonios</h3>
+      <ul class="modulo-lista">
+        <li>Como cortisol e insulina controlam sua gordura</li>
+        <li>Sono e emagrecimento: a conexao que ninguem te contou</li>
+        <li>Tecnicas anti-stress com base cientifica</li>
+        <li>Ciclo menstrual e emagrecimento: respeite suas fases</li>
+      </ul>
+    </div>
+    <div class="modulo-card reveal">
+      <div class="modulo-num">Modulo 05</div>
+      <h3 class="modulo-titulo">Manutencao e Vida Real</h3>
+      <ul class="modulo-lista">
+        <li>Como agir em festas, viagens e situacoes especiais</li>
+        <li>A regra 80/20 que permite flexibilidade sem culpa</li>
+        <li>Protocolo de retomada rapida pos-deslize</li>
+        <li>Como manter o resultado para o resto da vida</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM E -->
+<section class="paraquem-section">
+  <div class="paraquem-inner">
+    <span class="secao-tag reveal">Perfil ideal</span>
+    <h2 class="secao-titulo reveal">Este guia e <em>para voce?</em></h2>
+    <div class="paraquem-grid">
+      <div class="paraquem-col sim reveal">
+        <h3>✅ Sim, e para voce se...</h3>
+        <div class="paraquem-item"><span class="icone">✓</span>Voce ja tentou dieta e nao manteve o resultado</div>
+        <div class="paraquem-item"><span class="icone">✓</span>Quer emagrecer sem abrir mao da vida social</div>
+        <div class="paraquem-item"><span class="icone">✓</span>Nao tem horas livres para academia todo dia</div>
+        <div class="paraquem-item"><span class="icone">✓</span>Quer entender o proprio corpo de vez</div>
+        <div class="paraquem-item"><span class="icone">✓</span>Prefere um metodo pratico ao inves de teoria</div>
+        <div class="paraquem-item"><span class="icone">✓</span>Quer resultado sustentavel, nao rapido e temporario</div>
+      </div>
+      <div class="paraquem-col nao reveal">
+        <h3>❌ Nao e para voce se...</h3>
+        <div class="paraquem-item"><span class="icone">✗</span>Voce quer perder 10kg em 2 semanas</div>
+        <div class="paraquem-item"><span class="icone">✗</span>Procura uma dieta magica sem mudanca de habitos</div>
+        <div class="paraquem-item"><span class="icone">✗</span>Nao esta disposta a aplicar o que aprender</div>
+        <div class="paraquem-item"><span class="icone">✗</span>Quer resultado sem nenhum esforco</div>
+        <div class="paraquem-item"><span class="icone">✗</span>Ja tem um acompanhamento medico especializado</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depo-section">
+  <div class="depo-inner">
+    <span class="secao-tag reveal">Resultados reais</span>
+    <h2 class="secao-titulo reveal">O que dizem quem <em>ja aplicou</em></h2>
+    <div class="depo-grid">
+      <div class="depo-card reveal">
+        <div class="depo-estrelas">★★★★★</div>
+        <p class="depo-texto">"Perdi 9kg em 3 meses sem passar fome nenhum dia. O que mudou foi minha cabeca — aprendi a me olhar diferente. O modulo de mentalidade valeu o dobro do preco."</p>
+        <div class="depo-autora">
+          <div class="depo-avatar">C</div>
+          <div>
+            <div class="depo-nome">Camila R.</div>
+            <div class="depo-info">35 anos • Sao Paulo, SP</div>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card reveal">
+        <div class="depo-estrelas">★★★★★</div>
+        <p class="depo-texto">"Sempre achei que precisava de academia cara e dieta restritiva. Com 20 minutos em casa e a formula do prato, emagreci 11kg. Nunca fui tao consistente na vida."</p>
+        <div class="depo-autora">
+          <div class="depo-avatar">F</div>
+          <div>
+            <div class="depo-nome">Fernanda M.</div>
+            <div class="depo-info">41 anos • Belo Horizonte, MG</div>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card reveal">
+        <div class="depo-estrelas">★★★★★</div>
+        <p class="depo-texto">"O modulo de hormonios me abriu os olhos. Eu estava fazendo tudo certo e nao via resultado porque dormia mal e vivia estressada. Mudei isso e tudo mudou junto."</p>
+        <div class="depo-autora">
+          <div class="depo-avatar">J</div>
+          <div>
+            <div class="depo-nome">Juliana S.</div>
+            <div class="depo-info">38 anos • Curitiba, PR</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUS -->
+<section class="bonus-section">
+  <div class="bonus-inner">
+    <span class="secao-tag reveal">Bonus exclusivos</span>
+    <h2 class="secao-titulo reveal">Tudo que voce recebe <em>hoje</em></h2>
+    <p class="secao-sub reveal">Alem do guia completo, voce recebe esses materiais de apoio sem custo adicional.</p>
+    <div class="bonus-grid">
+      <div class="bonus-card reveal">
+        <div class="bonus-icon">📋</div>
+        <div>
+          <div class="bonus-nome">Cardapio de 7 Dias</div>
+          <div class="bonus-desc">Sugestoes de refeicoes para todos os dias da semana com opcoes de substituicao.</div>
+          <div class="bonus-valor">Valor: R$27</div>
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="bonus-icon">✅</div>
+        <div>
+          <div class="bonus-nome">Checklist Diario de Habitos</div>
+          <div class="bonus-desc">8 habitos para marcar todo dia. Imprima ou use no celular para nao perder o foco.</div>
+          <div class="bonus-valor">Valor: R$17</div>
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="bonus-icon">🛒</div>
+        <div>
+          <div class="bonus-nome">Lista de Compras Modelo</div>
+          <div class="bonus-desc">Lista semanal completa com tudo que voce precisa para montar refeicoes saudaveis.</div>
+          <div class="bonus-valor">Valor: R$17</div>
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="bonus-icon">📊</div>
+        <div>
+          <div class="bonus-nome">Tabela de Referencias Nutricionais</div>
+          <div class="bonus-desc">Proteinas, carboidratos e gorduras boas — o que comer e em que proporcao.</div>
+          <div class="bonus-valor">Valor: R$17</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="oferta-section" id="oferta">
+  <span class="secao-tag reveal">Oferta especial de lancamento</span>
+  <h2 class="secao-titulo reveal" style="text-align:center;margin:0 auto 48px;">Comece hoje por <em>apenas</em></h2>
+  <div class="preco-box reveal">
+    <span class="preco-tag-box">🔥 Preco de lancamento</span>
+    <div class="preco-de">De R$97,00</div>
+    <div class="preco-por"><sup>R$</sup>37</div>
+    <div class="preco-desc">pagamento unico • acesso imediato • download em PDF</div>
+    <div class="preco-inclui">
+      <div class="preco-inclui-item">Guia completo — 5 modulos e 18 paginas</div>
+      <div class="preco-inclui-item">Cardapio de 7 dias com opcoes de substituicao</div>
+      <div class="preco-inclui-item">Checklist diario de habitos</div>
+      <div class="preco-inclui-item">Lista de compras modelo</div>
+      <div class="preco-inclui-item">Tabela de referencias nutricionais</div>
+      <div class="preco-inclui-item">Acesso vitalicio e atualizacoes gratuitas</div>
+    </div>
+    <a href="#" class="btn-cta-grande">Quero meu acesso agora →</a>
+    <div class="preco-seguro">
+      🔒 Pagamento 100% seguro via Kiwify / Hotmart
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="garantia-section">
+  <div class="garantia-inner">
+    <div class="garantia-icon">🛡️</div>
+    <div>
+      <h3 class="garantia-titulo">Garantia incondicional de 7 dias</h3>
+      <p class="garantia-texto">
+        Se por qualquer motivo voce nao ficar satisfeita, basta me enviar um e-mail em ate 7 dias apos a compra e eu devolverei 100% do seu dinheiro — sem perguntas, sem burocracia. O risco e todo meu.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="faq-inner">
+    <span class="secao-tag reveal">Duvidas frequentes</span>
+    <h2 class="secao-titulo reveal" style="margin-bottom:32px;">Perguntas <em>respondidas</em></h2>
+    <div class="faq-item reveal">
+      <button class="faq-pergunta" onclick="toggleFaq(this)">
+        Preciso ter experiencia com dieta ou academia?
+        <span class="icone-faq">+</span>
+      </button>
+      <div class="faq-resposta">Nao. O guia foi criado exatamente para quem começa do zero ou para quem ja tentou de tudo e nao manteve resultado. A linguagem e acessivel e o metodo e progressivo.</div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-pergunta" onclick="toggleFaq(this)">
+        Como recebo o material apos a compra?
+        <span class="icone-faq">+</span>
+      </button>
+      <div class="faq-resposta">Imediatamente apos a confirmacao do pagamento, voce recebe um e-mail com o link para download do PDF. Acesso instantaneo, 24 horas por dia.</div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-pergunta" onclick="toggleFaq(this)">
+        Funciona para quem tem mais de 40 anos?
+        <span class="icone-faq">+</span>
+      </button>
+      <div class="faq-resposta">Sim. O guia inclui um modulo inteiro sobre hormonios e ciclo menstrual, justamente porque o corpo feminino muda com a idade. Mulheres entre 35 e 55 anos sao o perfil que mais se beneficia deste metodo.</div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-pergunta" onclick="toggleFaq(this)">
+        Preciso comprar suplementos ou equipamentos?
+        <span class="icone-faq">+</span>
+      </button>
+      <div class="faq-resposta">Nao. O protocolo de exercicios usa apenas o peso do proprio corpo. A alimentacao usa ingredientes comuns. Nenhum suplemento e necessario.</div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-pergunta" onclick="toggleFaq(this)">
+        E seguro para quem tem alguma condicao de saude?
+        <span class="icone-faq">+</span>
+      </button>
+      <div class="faq-resposta">O guia e educacional e nao substitui acompanhamento medico. Se voce tem condicoes de saude especificas, consulte seu medico antes de iniciar qualquer mudanca de habitos.</div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-pergunta" onclick="toggleFaq(this)">
+        Posso acessar pelo celular?
+        <span class="icone-faq">+</span>
+      </button>
+      <div class="faq-resposta">Sim. O PDF pode ser lido em qualquer dispositivo — celular, tablet ou computador. Voce tambem pode imprimir se preferir.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER CTA -->
+<section class="footer-cta">
+  <span class="secao-tag" style="color:var(--verde-vivo);">Sua decisao</span>
+  <h2 class="secao-titulo">A mudanca que voce quer começa <em>hoje</em></h2>
+  <p class="secao-sub">Voce pode continuar tentando metodos que nao funcionam, ou pode dar um passo diferente agora. O investimento e minimo. O resultado pode ser para o resto da vida.</p>
+  <a href="#oferta" class="btn-cta" style="font-size:18px;padding:22px 48px;">
+    Quero comecar agora por R$37 →
+  </a>
+</section>
+
+<div class="footer-bottom">
+  <p>© 2025 Metodo Emagrecimento Definitivo · Todos os direitos reservados</p>
+  <p style="margin-top:6px;">Este produto e digital e entregue em formato PDF. Resultados individuais podem variar.</p>
+</div>
+
+<script>
+// Sticky bar
+window.addEventListener('scroll', () => {
+  const bar = document.getElementById('stickyBar');
+  bar.classList.toggle('visivel', window.scrollY > 500);
+});
+
+// Reveal on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// FAQ
+function toggleFaq(btn) {
+  btn.parentElement.classList.toggle('open');
+}
+</script>
+</body>
+</html>
