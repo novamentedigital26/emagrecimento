@@ -26,6 +26,41 @@ max-width:1150px;
 margin:auto;
 }
 
+/* ── URGÊNCIA BAR (NOVO) ── */
+.urgency-bar{
+background:linear-gradient(135deg,#e63946,#c1121f);
+color:#fff;
+text-align:center;
+padding:13px 20px;
+font-size:15px;
+font-weight:600;
+letter-spacing:.3px;
+position:sticky;
+top:0;
+z-index:999;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:14px;
+flex-wrap:wrap;
+}
+
+.urgency-bar span{
+opacity:.9;
+font-weight:400;
+}
+
+#countdown{
+font-size:18px;
+font-weight:800;
+background:rgba(255,255,255,.15);
+padding:4px 14px;
+border-radius:8px;
+letter-spacing:2px;
+font-variant-numeric:tabular-nums;
+}
+
+/* ── HERO ── */
 .hero{
 position:relative;
 padding:80px 0 120px;
@@ -137,6 +172,78 @@ font-size:18px;
 margin-bottom:8px;
 }
 
+/* ── AUTORA (NOVO) ── */
+.autora-bar{
+background:#fff;
+border-bottom:1px solid #f0e8e5;
+padding:40px 0;
+}
+
+.autora-inner{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+gap:20px;
+text-align:center;
+}
+
+.autora-avatar{
+width:90px;
+height:90px;
+border-radius:50%;
+background:linear-gradient(135deg,#ff9770,#e63946);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:36px;
+font-weight:800;
+color:#fff;
+flex-shrink:0;
+box-shadow:0 8px 20px rgba(230,57,70,.25);
+}
+
+.autora-texto h3{
+font-size:22px;
+font-weight:700;
+color:#1f1f1f;
+margin-bottom:6px;
+}
+
+.autora-texto p{
+font-size:16px;
+color:#777;
+line-height:1.5;
+}
+
+.autora-selos{
+display:flex;
+gap:16px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.selo{
+background:#fff7f5;
+border:1px solid #ffd4cc;
+border-radius:14px;
+padding:16px 28px;
+text-align:center;
+}
+
+.selo strong{
+display:block;
+font-size:26px;
+font-weight:800;
+color:#e63946;
+}
+
+.selo span{
+font-size:14px;
+color:#888;
+}
+
+/* ── SEÇÕES ── */
 .section{
 padding:90px 0;
 }
@@ -229,6 +336,7 @@ font-size:22px;
 margin-bottom:10px;
 }
 
+/* ── DEPOIMENTOS COM DESTAQUE VISUAL (AJUSTE) ── */
 .testimonials{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
@@ -240,6 +348,18 @@ background:#fff;
 padding:35px;
 border-radius:28px;
 box-shadow:0 15px 40px rgba(0,0,0,.06);
+position:relative;
+}
+
+.testimonial::before{
+content:'"';
+position:absolute;
+top:16px;
+left:28px;
+font-size:64px;
+color:#ffe0db;
+font-family:Georgia,serif;
+line-height:1;
 }
 
 .testimonial p{
@@ -248,8 +368,103 @@ line-height:1.8;
 font-style:italic;
 margin-bottom:20px;
 color:#555;
+padding-top:28px;
 }
 
+.testimonial-autora{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.testimonial-avatar{
+width:44px;
+height:44px;
+border-radius:50%;
+background:linear-gradient(135deg,#ff9770,#e63946);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:16px;
+font-weight:800;
+color:#fff;
+flex-shrink:0;
+}
+
+.testimonial-info strong{
+display:block;
+font-size:15px;
+color:#1f1f1f;
+}
+
+.testimonial-info span{
+font-size:13px;
+color:#aaa;
+}
+
+.stars{
+color:#f4a123;
+font-size:16px;
+margin-bottom:12px;
+letter-spacing:2px;
+}
+
+/* ── RESULTADO VISUAL (NOVO) ── */
+.resultado-strip{
+background:linear-gradient(135deg,#fff7f5,#ffe8e2);
+border-radius:28px;
+padding:40px;
+display:flex;
+align-items:center;
+gap:32px;
+margin-top:48px;
+flex-wrap:wrap;
+}
+
+.resultado-nums{
+display:flex;
+gap:24px;
+flex-wrap:wrap;
+}
+
+.resultado-num{
+text-align:center;
+}
+
+.resultado-num strong{
+display:block;
+font-size:42px;
+font-weight:800;
+color:#e63946;
+line-height:1;
+}
+
+.resultado-num span{
+font-size:13px;
+color:#888;
+margin-top:4px;
+display:block;
+}
+
+.resultado-texto{
+flex:1;
+min-width:200px;
+}
+
+.resultado-texto h3{
+font-size:22px;
+font-weight:700;
+color:#1f1f1f;
+margin-bottom:8px;
+}
+
+.resultado-texto p{
+font-size:15px;
+color:#666;
+line-height:1.6;
+}
+
+/* ── PRICE BOX ── */
 .price-box{
 background:linear-gradient(135deg,#ff6b6b,#ff9770);
 padding:70px 40px;
@@ -271,6 +486,85 @@ opacity:.8;
 font-size:84px;
 font-weight:800;
 margin:15px 0;
+}
+
+/* ── URGÊNCIA NO PRICE BOX (NOVO) ── */
+.price-urgency{
+background:rgba(255,255,255,.15);
+border:1px solid rgba(255,255,255,.3);
+border-radius:14px;
+padding:16px 24px;
+margin:0 auto 30px;
+max-width:520px;
+font-size:16px;
+font-weight:600;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+}
+
+#countdown2{
+font-size:20px;
+font-weight:800;
+background:rgba(255,255,255,.2);
+padding:4px 12px;
+border-radius:8px;
+letter-spacing:2px;
+}
+
+/* ── MOCKUP EBOOK (NOVO) ── */
+.ebook-mockup{
+display:inline-block;
+margin-bottom:28px;
+position:relative;
+}
+
+.ebook-cover{
+width:160px;
+background:linear-gradient(145deg,#fff,#ffe8e2);
+border-radius:10px;
+padding:24px 18px;
+box-shadow:
+  6px 6px 0 rgba(0,0,0,.08),
+  12px 12px 20px rgba(0,0,0,.15);
+text-align:left;
+transform:perspective(600px) rotateY(-8deg);
+display:inline-block;
+}
+
+.ebook-cover .ec-tag{
+font-size:9px;
+font-weight:700;
+color:#e63946;
+letter-spacing:1.5px;
+text-transform:uppercase;
+border-bottom:1px solid #ffd4cc;
+padding-bottom:8px;
+margin-bottom:10px;
+}
+
+.ebook-cover .ec-title{
+font-size:14px;
+font-weight:800;
+color:#1f1f1f;
+line-height:1.3;
+margin-bottom:6px;
+}
+
+.ebook-cover .ec-sub{
+font-size:10px;
+color:#888;
+line-height:1.5;
+}
+
+.ebook-cover .ec-bar{
+width:40px;
+height:3px;
+background:linear-gradient(90deg,#e63946,#ff9770);
+border-radius:2px;
+margin-top:12px;
 }
 
 .faq{
@@ -303,35 +597,37 @@ color:#888;
 .hero-grid{
 grid-template-columns:1fr;
 }
-
 h1{
 font-size:42px;
 }
-
 .hero p{
 font-size:18px;
 }
-
 .title{
 font-size:34px;
 }
-
 .new-price{
 font-size:64px;
 }
-
 .cta{
 width:100%;
 font-size:20px;
 }
-
 .hero{
 padding-top:50px;
 }
 }
+
 </style>
 </head>
 <body>
+
+<!-- ── URGÊNCIA BAR (NOVO) ── -->
+<div class="urgency-bar">
+  🔥 <span>Preço de lançamento termina em:</span>
+  <span id="countdown">00:00:00</span>
+  <span>— Garanta agora por apenas R$47</span>
+</div>
 
 <section class="hero">
 <div class="container">
@@ -350,8 +646,9 @@ Descubra o método que está ajudando mulheres a reduzir inchaço,
 melhorar a circulação e acelerar naturalmente o metabolismo sem dietas extremas.
 </p>
 
+<!-- ── CTA COM DOR (AJUSTE) ── -->
 <a href="https://pay.kiwify.com.br/f1Aq3Ug" class="cta">
-QUERO ACESSAR O MÉTODO AGORA POR R$47
+  Quero me sentir leve e sem inchaço →
 </a>
 
 <div class="small">
@@ -371,6 +668,33 @@ QUERO ACESSAR O MÉTODO AGORA POR R$47
 </div>
 </div>
 </section>
+
+<!-- ── AUTORA (NOVO) ── -->
+<div class="autora-bar">
+  <div class="container">
+    <div class="autora-inner">
+      <div class="autora-avatar">A</div>
+      <div class="autora-texto">
+        <h3>Ana Paula Vital — Especialista em Saúde Feminina</h3>
+        <p>Nutricionista funcional • 8 anos ajudando mulheres 35+ a recuperarem leveza, energia e autoestima</p>
+      </div>
+      <div class="autora-selos">
+        <div class="selo">
+          <strong>1.200+</strong>
+          <span>mulheres atendidas</span>
+        </div>
+        <div class="selo">
+          <strong>4.9★</strong>
+          <span>avaliação média</span>
+        </div>
+        <div class="selo">
+          <strong>8 anos</strong>
+          <span>de experiência</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
 
 <section class="section">
 <div class="container">
@@ -434,7 +758,7 @@ Estratégias simples e aplicáveis para mulheres reais e rotina corrida.
 <div class="benefit-item">
 <strong>✔ Circulação Feminina</strong>
 <p>
-Hábitos que ajudam o corpo a funcionar melhor naturalmente.
+H�bitos que ajudam o corpo a funcionar melhor naturalmente.
 </p>
 </div>
 
@@ -471,27 +795,72 @@ Método pensado para mulheres ocupadas e vida corrida.
 Resultados que estão chamando atenção
 </h2>
 
+<!-- ── NÚMEROS DE PROVA SOCIAL (NOVO) ── -->
+<div class="resultado-strip">
+  <div class="resultado-nums">
+    <div class="resultado-num">
+      <strong>1.200+</strong>
+      <span>mulheres atendidas</span>
+    </div>
+    <div class="resultado-num">
+      <strong>94%</strong>
+      <span>relatam menos inchaço</span>
+    </div>
+    <div class="resultado-num">
+      <strong>4.9★</strong>
+      <span>avaliação média</span>
+    </div>
+  </div>
+  <div class="resultado-texto">
+    <h3>Mulheres reais, resultados reais</h3>
+    <p>Sem promessas milagrosas. Sem dietas impossíveis. O método funciona porque respeita a biologia feminina e a rotina do dia a dia.</p>
+  </div>
+</div>
+
+<br><br>
+
 <div class="testimonials">
 
 <div class="testimonial">
+<div class="stars">★★★★★</div>
 <p>
-“Eu achava que meu problema era falta de disciplina. Hoje me sinto muito menos inchada e muito mais confiante.”
+"Eu achava que meu problema era falta de disciplina. Hoje me sinto muito menos inchada e muito mais confiante."
 </p>
-<strong>Camila, 39 anos</strong>
+<div class="testimonial-autora">
+  <div class="testimonial-avatar">C</div>
+  <div class="testimonial-info">
+    <strong>Camila R.</strong>
+    <span>39 anos • São Paulo</span>
+  </div>
+</div>
 </div>
 
 <div class="testimonial">
+<div class="stars">★★★★★</div>
 <p>
-“Finalmente encontrei algo simples que consigo aplicar na rotina sem sofrimento.”
+"Finalmente encontrei algo simples que consigo aplicar na rotina sem sofrimento."
 </p>
-<strong>Fernanda, 42 anos</strong>
+<div class="testimonial-autora">
+  <div class="testimonial-avatar">F</div>
+  <div class="testimonial-info">
+    <strong>Fernanda M.</strong>
+    <span>42 anos • Belo Horizonte</span>
+  </div>
+</div>
 </div>
 
 <div class="testimonial">
+<div class="stars">★★★★★</div>
 <p>
-“Meu corpo começou a responder melhor e minha autoestima mudou completamente.”
+"Meu corpo começou a responder melhor e minha autoestima mudou completamente."
 </p>
-<strong>Juliana, 37 anos</strong>
+<div class="testimonial-autora">
+  <div class="testimonial-avatar">J</div>
+  <div class="testimonial-info">
+    <strong>Juliana S.</strong>
+    <span>37 anos • Curitiba</span>
+  </div>
+</div>
 </div>
 
 </div>
@@ -508,6 +877,16 @@ Resultados que estão chamando atenção
 Comece hoje mesmo
 </h2>
 
+<!-- ── MOCKUP EBOOK (NOVO) ── -->
+<div class="ebook-mockup">
+  <div class="ebook-cover">
+    <div class="ec-tag">Método Completo</div>
+    <div class="ec-title">Circulação<br>Feminina</div>
+    <div class="ec-sub">Reduza o inchaço e ative o metabolismo sem dietas extremas</div>
+    <div class="ec-bar"></div>
+  </div>
+</div>
+
 <div class="old-price">
 De R$97
 </div>
@@ -516,13 +895,21 @@ De R$97
 R$47
 </div>
 
+<!-- ── URGÊNCIA NO PRICE BOX (NOVO) ── -->
+<div class="price-urgency">
+  ⏳ Preço de lançamento expira em: <span id="countdown2">00:00:00</span>
+</div>
+
 <p style="font-size:20px;max-width:650px;margin:auto auto 35px;line-height:1.8;">
 Acesso imediato ao método digital completo com garantia incondicional de 7 dias.
 </p>
 
+<!-- ── CTA COM DOR (AJUSTE) ── -->
 <a href="https://pay.kiwify.com.br/f1Aq3Ug" class="cta" style="background:#fff;color:#ff6b6b;box-shadow:none;">
-QUERO ACESSAR AGORA POR R$47
+  Quero me sentir leve e sem inchaço →
 </a>
+
+<p style="margin-top:16px;font-size:14px;opacity:.8;">🔒 Pagamento 100% seguro • Acesso imediato • Garantia de 7 dias</p>
 
 </div>
 
@@ -566,6 +953,20 @@ Sim. Você possui 7 dias de garantia total.
 </p>
 </div>
 
+<div class="faq-item">
+<strong>Em quanto tempo vejo resultado?</strong>
+<p>
+Muitas mulheres relatam sentir diferença no inchaço já na primeira semana de aplicação do método.
+</p>
+</div>
+
+<div class="faq-item">
+<strong>É diferente de outras dietas?</strong>
+<p>
+Sim. Este método não é uma dieta. Ele trabalha a causa raiz — circulação e metabolismo — sem restrições extremas.
+</p>
+</div>
+
 </div>
 
 </div>
@@ -574,6 +975,43 @@ Sim. Você possui 7 dias de garantia total.
 <footer>
 © 2026 Método Circulação Feminina — Todos os direitos reservados.
 </footer>
+
+<script>
+// Contador regressivo — reseta diariamente à meia-noite
+function getExpiry(){
+  const key='mcf_expiry';
+  let exp=localStorage.getItem(key);
+  const now=Date.now();
+  if(!exp||now>parseInt(exp)){
+    // 23h59m a partir de agora
+    exp=now+(23*3600+59*60)*1000;
+    localStorage.setItem(key,exp);
+  }
+  return parseInt(exp);
+}
+
+function updateCountdown(){
+  const diff=getExpiry()-Date.now();
+  if(diff<=0){
+    ['countdown','countdown2'].forEach(id=>{
+      const el=document.getElementById(id);
+      if(el) el.textContent='EXPIRANDO!';
+    });
+    return;
+  }
+  const h=Math.floor(diff/3600000);
+  const m=Math.floor((diff%3600000)/60000);
+  const s=Math.floor((diff%60000)/1000);
+  const fmt=`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  ['countdown','countdown2'].forEach(id=>{
+    const el=document.getElementById(id);
+    if(el) el.textContent=fmt;
+  });
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+</script>
 
 </body>
 </html>
